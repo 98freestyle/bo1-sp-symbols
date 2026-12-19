@@ -46,5 +46,6 @@ address,name,ref,source
 0x0243FD0C,cl_paused,.data,src/client_mp/cl_scrn_mp.cpp:516
 0x0261CBD8,sv_restoreDvars,.data,src/game_sp/g_sp_savegame.cpp:784
 0x02899CDC,g_gameskill,.data,src/game_sp/g_sp_savegame.cpp:503
+0x02FF6888,cg_fov,.data,manual
 0x02FF68CC,cl_paused,.data,src/cgame_mp/cg_view_mp.cpp:4564
 0x03B1FD50,r_shaderWarming,.data,src/gfx_d3d/r_dvars.cpp:433
