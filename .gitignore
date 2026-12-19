@@ -1,0 +1,7 @@
+tools/ghidra_*_PUBLIC/
+work/
+__pycache__/
+AGENTS.md
+CLAUDE.md
+.claude/
+docs/STATUS.md

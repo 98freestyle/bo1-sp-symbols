@@ -1,0 +1,139 @@
+address,kind,names_nearby,source
+0x0040C8F0,function,,src/game_sp/g_sp_savegame.h:69; src/game_sp/g_sp_savegame.h:70
+0x00419990,function,,src/game/actor_zombie_exposed.cpp:498
+0x0042CAD0,function,,src/game/actor_function_table.cpp:75
+0x00431A60,function,,src/game/actor_zombie_exposed.cpp:471
+0x00432940,function,,src/game/actor_zombie_exposed.cpp:544
+0x00433250,function,,src/game/actor_function_table.cpp:75
+0x0043C140,function,,src/game/actor_function_table.cpp:77
+0x0044FF30,function,,src/game/actor_zombie_exposed.cpp:3540
+0x004544C0,function,,src/game/actor_function_table.cpp:64; src/game/actor_function_table.cpp:121
+0x004544C7,code,,src/game/actor_zombie_exposed.cpp:4098
+0x00466830,function,,src/game/actor_zombie_exposed.cpp:498
+0x0046A230,function,,src/game/actor_function_table.cpp:80
+0x0046BE1C,code,,src/game_sp/g_sp_loadgame.cpp:209
+0x0046BE76,code,,src/game_sp/g_sp_loadgame.cpp:209
+0x00474EA0,function,,src/game/actor_zombie_exposed.cpp:379
+0x0047FAE0,function,,src/game/actor_zombie_exposed.cpp:610
+0x00489730,function,,src/game/actor_zombie_exposed.cpp:124
+0x00497520,function,,src/game_sp/g_sp_savegame.h:67
+0x004B3E90,function,,src/game/actor_zombie_exposed.cpp:516; src/game/actor_zombie_exposed.cpp:558
+0x004B5EE0,function,,src/game_sp/g_sp_savegame.cpp:1275
+0x004C7F00,function,,src/game_sp/g_sp_savegame.cpp:85
+0x004CCB10,function,,src/game/actor_function_table.cpp:75
+0x004DFE10,function,,src/game/actor_zombie_exposed.cpp:582
+0x004E31F0,function,CG_RefreshAllHudFades,src/cgame_mp/cg_draw_mp.cpp:536
+0x004E8E4E,code,,src/game/actor_zombie_exposed.cpp:3465
+0x004E9120,function,,src/game/actor_zombie_exposed.cpp:696
+0x004EE360,function,,src/game/actor_zombie_exposed.cpp:518
+0x004EEC10,function,,src/game/actor_function_table.cpp:64
+0x004F1130,function,,src/game_sp/g_sp_savegame.cpp:60
+0x004F5A70,function,G_SpawnActorEntity,src/game_sp/actor_sp_ext.cpp:161
+0x004FBE10,function,,src/game/actor_zombie_exposed.cpp:389
+0x004FF790,function,,src/game/actor_zombie_exposed.cpp:378
+0x0050DD40,function,,src/game/actor_function_table.cpp:64; src/game/actor_function_table.cpp:77; src/game/actor_function_table.cpp:80; src/game/actor_function_table.cpp:84; src/game/actor_function_table.cpp:122
+0x00512670,function,,src/game_sp/g_sp_savegame.cpp:949
+0x00518010,function,,src/game/actor_zombie_exposed.cpp:474
+0x0052A1B0,function,,src/game/actor_function_table.cpp:75
+0x00537AE0,function,,src/game/actor_zombie_exposed.cpp:694
+0x005409C2,code,,src/game_mp/g_combat_mp.cpp:608
+0x00552810,function,,src/game/actor_zombie_exposed.cpp:853
+0x00555B90,function,,src/game/actor_zombie_exposed.cpp:3827
+0x005591F0,function,,src/game/actor_function_table.cpp:122
+0x00565100,function,,src/game/actor_zombie_exposed.cpp:854
+0x005655C0,function,,src/game/actor_zombie_exposed.cpp:2583; src/game/actor_zombie_exposed.cpp:2613
+0x00565940,function,,src/game/actor_function_table.cpp:64; src/game/actor_function_table.cpp:75; src/game/actor_function_table.cpp:122
+0x005731F0,function,,src/game/actor_function_table.cpp:75
+0x00573F90,function,,src/game/actor_function_table.cpp:84
+0x0059A900,function,,src/game/actor_zombie_exposed.cpp:639
+0x005B8190,function,,src/game/actor_zombie_exposed.cpp:3854
+0x005CC800,function,,src/game/actor_function_table.cpp:75; src/game/actor_function_table.cpp:84
+0x005DE513,code,,src/game/actor_zombie_exposed.cpp:962
+0x005DFC20,function,,src/game/actor_zombie_exposed.cpp:473
+0x005F2D40,function,,src/game/actor_function_table.cpp:84
+0x005F8970,function,,src/game/actor_function_table.cpp:64; src/game/actor_function_table.cpp:121
+0x005FC750,function,,src/game/actor_function_table.cpp:77; src/game/actor_function_table.cpp:80; src/game/actor_function_table.cpp:84
+0x0061A730,function,,src/game/actor_zombie_exposed.cpp:577
+0x00628AF0,function,,src/game/actor_zombie_exposed.cpp:406
+0x00629A20,function,,src/game/actor_zombie_exposed.cpp:866
+0x0062A110,function,,src/game/actor_function_table.cpp:64; src/game/actor_function_table.cpp:121
+0x0063FE80,function,,src/game/actor_zombie_exposed.cpp:703; src/game/actor_zombie_exposed.cpp:3854
+0x00651A30,function,,src/game/actor_function_table.cpp:80
+0x00655CF6,code,,src/cgame_mp/cg_draw_mp.cpp:536
+0x00655D0E,code,,src/cgame_mp/cg_draw_mp.cpp:536
+0x006589C0,function,,src/game/actor_function_table.cpp:77
+0x00658C50,function,,src/game/actor_zombie_exposed.cpp:855
+0x0065B2B0,function,,src/game/actor_function_table.cpp:77
+0x0065B9C0,function,,src/game/actor_function_table.cpp:77
+0x006632CD,code,,src/clientscript/cscr_save.cpp:561
+0x00674400,function,,src/game/actor_function_table.cpp:80
+0x00681710,function,,src/game/actor_function_table.cpp:80
+0x0068BE40,function,,src/game_sp/g_sp_savegame.h:72
+0x006948E0,function,,src/game/actor_function_table.cpp:64; src/game/actor_function_table.cpp:80; src/game/actor_function_table.cpp:84; src/game/actor_function_table.cpp:121
+0x00696F30,function,,src/game/actor_function_table.cpp:84
+0x00699730,function,,src/game/actor_zombie_exposed.cpp:563
+0x006DA090,function,,src/game_sp/g_sp_loadgame.cpp:200
+0x007BFDC3,code,,src/game/actor_zombie_exposed.cpp:3226
+0x007BFE15,code,,src/game/actor_zombie_exposed.cpp:3226
+0x007C0044,code,,src/game/actor_zombie_exposed.cpp:2486
+0x007C6880,function,,src/game/actor_zombie_exposed.cpp:2214
+0x007CE220,function,,src/game_sp/actor_sp_ext.h:61
+0x007CE2C0,function,,src/game_sp/actor_sp_ext.h:61
+0x007D2E91,code,,src/game/actor_zombie_exposed.cpp:1106
+0x007DA700,function,G_FinishPlayerDamage,src/game_mp/g_combat_mp.cpp:609
+0x00802CF7,code,,src/game_mp/g_scr_main_mp.cpp:10311
+0x00802D1A,code,,src/game_mp/g_scr_main_mp.cpp:10311
+0x008190B0,function,,src/game_sp/g_sp_savegame.h:67
+0x00967B8A,function,,src/game/actor_zombie_exposed.cpp:606
+0x009D3F88,.rdata,,src/EffectsCore/fx_draw.cpp:76; src/universal/com_math.h:391
+0x00A53F78,.rdata,table,src/game/sentient.cpp:134
+0x00A602D0,.rdata,,src/cgame/cg_sp_hud.cpp:403
+0x00A60360,.rdata,,src/cgame/cg_sp_hud.cpp:402
+0x00A60400,.rdata,,src/cgame/cg_sp_hud.cpp:364
+0x00A60440,.rdata,zombietron,src/cgame/cg_sp_hud.cpp:402
+0x00A60480,.rdata,default,src/cgame/cg_sp_hud.cpp:403
+0x00A60520,.rdata,arcademode,src/cgame/cg_sp_hud.cpp:402
+0x00A605D0,.rdata,table,src/cgame/cg_sp_hud.cpp:368; src/cgame/cg_sp_hud.cpp:636
+0x00A60650,.rdata,,src/cgame/cg_sp_hud.cpp:67
+0x00A60670,.rdata,,src/cgame/cg_sp_hud.cpp:68
+0x00B83D78,.data,,src/game_sp/g_sp_savegame.cpp:72
+0x00BDF508,.data,,src/game_sp/g_sp_savegame.cpp:484; src/game_sp/g_sp_savegame.cpp:848
+0x00E19E40,.data,m_list_support_dir,src/physics/phys_gjk_sep_dir.cpp:177
+0x01C018B0,.data,,src/game_sp/g_sp_savegame.cpp:476; src/game_sp/g_sp_savegame.cpp:843
+0x01C0488C,.data,,src/game_sp/g_sp_savegame.cpp:465; src/game_sp/g_sp_savegame.cpp:824
+0x01C04890,.data,,src/game_sp/g_sp_savegame.cpp:464; src/game_sp/g_sp_savegame.cpp:823
+0x01C0532C,.data,savepersist,src/game_sp/g_sp_savegame.cpp:472; src/game_sp/g_sp_savegame.cpp:481; src/game_sp/g_sp_savegame.cpp:839
+0x01C05330,.data,,src/game_sp/g_sp_savegame.cpp:500; src/game_sp/g_sp_savegame.cpp:860
+0x01C05334,.data,,src/game_sp/g_sp_savegame.cpp:501; src/game_sp/g_sp_savegame.cpp:861
+0x01C0533C,.data,savepersist,src/game_sp/g_sp_savegame.cpp:481; src/game_sp/g_sp_savegame.cpp:847
+0x01C06BE8,.data,,src/game_sp/g_sp_savegame.cpp:475; src/game_sp/g_sp_savegame.cpp:842
+0x01C06BEC,.data,x01C018B0,src/game_sp/g_sp_savegame.cpp:477; src/game_sp/g_sp_savegame.cpp:844
+0x01C06BF4,.data,,src/game_sp/g_sp_savegame.cpp:477; src/game_sp/g_sp_savegame.cpp:845
+0x01C06BFC,.data,,src/game_sp/g_sp_savegame.cpp:477; src/game_sp/g_sp_savegame.cpp:846
+0x01C07014,.data,,src/game_sp/g_sp_savegame.cpp:470; src/game_sp/g_sp_savegame.cpp:837
+0x01C07018,.data,,src/game_sp/g_sp_savegame.cpp:473; src/game_sp/g_sp_savegame.cpp:840
+0x01C0701C,.data,,src/game_sp/g_sp_savegame.cpp:474; src/game_sp/g_sp_savegame.cpp:841
+0x01C07020,.data,,src/game_sp/g_sp_savegame.cpp:471; src/game_sp/g_sp_savegame.cpp:838
+0x01C07074,.data,,src/game_sp/g_sp_savegame.cpp:502; src/game_sp/g_sp_savegame.cpp:862
+0x01C08AE4,.data,,src/game_sp/g_sp_savegame.cpp:467; src/game_sp/g_sp_savegame.cpp:826
+0x01C08AE8,.data,,src/game_sp/g_sp_savegame.cpp:468; src/game_sp/g_sp_savegame.cpp:827
+0x01C08AEC,.data,,src/game_sp/g_sp_savegame.cpp:466; src/game_sp/g_sp_savegame.cpp:825
+0x01D04BA0,.data,,src/game_sp/g_sp_savegame.cpp:83; src/game_sp/g_sp_savegame.h:80
+0x01D04BA4,.data,,src/game_sp/g_sp_savegame.cpp:84
+0x01D04BA8,.data,,src/game_sp/g_sp_savegame.cpp:78
+0x01D1509C,.data,,src/game_sp/g_sp_savegame.cpp:78
+0x01D25590,.data,,src/game_sp/g_sp_savegame.cpp:79
+0x01F25590,.data,,src/game_sp/g_sp_savegame.cpp:80
+0x02065590,.data,,src/game_sp/g_sp_savegame.cpp:81
+0x02265590,.data,,src/game_sp/g_sp_savegame.cpp:82
+0x023A5594,.data,,src/game_sp/g_sp_savegame.cpp:85
+0x023A5598,.data,at,src/game_sp/g_sp_savegame.cpp:60; src/game_sp/g_sp_savegame.cpp:73
+0x027F76A8,.data,,src/game_sp/g_sp_savegame.cpp:463; src/game_sp/g_sp_savegame.cpp:822
+0x02865E80,.data,,src/game_sp/g_sp_loadgame.cpp:231
+0x02899800,.data,,src/game_sp/g_sp_savegame.cpp:69
+0x02899CD4,.data,,src/game_sp/g_sp_savegame.cpp:70
+0x02899CD8,.data,,src/game_sp/g_sp_savegame.cpp:71
+0x0336A8A4,.data,,src/DW/dwNet.cpp:1481
+0x0336D6A0,.data,qos_data,src/DW/dwQoS.cpp:105
+0x0336E324,.data,the,src/DW/dwStats.cpp:279
+0x03ED0060,.data,,src/game/g_missile.cpp:3534

@@ -1,0 +1,747 @@
+address,in_function,source
+0x0040391A,CG_SelectWeaponIndex,src/cgame/cg_weapons.cpp:7411
+0x00403972,,src/cgame/cg_weapons.cpp:7421
+0x004050EC,,src/clientscript/cscr_save.cpp:264
+0x004075F9,,src/cgame/cg_draw_debug.cpp:1387; src/client_mp/cl_scrn_mp.cpp:122; src/gfx_d3d/r_dvars.cpp:2683
+0x004076AD,,src/cgame/cg_draw_debug.cpp:1387
+0x00407D4C,,src/sound/snd.cpp:3532
+0x00407D62,,src/sound/snd.cpp:3532
+0x004185D2,,src/game_sp/g_scr_sp_players_x1.cpp:324
+0x0041865F,,src/game_sp/g_scr_sp_players_x1.cpp:324
+0x00418D95,,src/game_sp/g_sp_lookat.cpp:93
+0x00418E89,,src/game_sp/g_sp_lookat.cpp:93
+0x00418F69,,src/game_sp/g_sp_lookat.cpp:110
+0x00418FBA,,src/game_sp/g_sp_lookat.cpp:110
+0x004191D9,,src/game_sp/g_sp_lookat.cpp:178
+0x0041B371,,src/universal/com_files.cpp:2873
+0x0041DEF0,G_SP_CheckLevelExit,src/game_sp/g_scr_sp_players.cpp:58
+0x0042094E,UI_RunMenuScript,src/ui/ui_main.cpp:1120
+0x00420960,,src/ui/ui_main.cpp:1121
+0x0042FD48,,src/cgame_mp/cg_anim_commands.cpp:483
+0x0042FD69,,src/cgame_mp/cg_anim_commands.cpp:483
+0x0042FE08,,src/cgame_mp/cg_anim_commands.cpp:499; src/cgame_mp/cg_anim_commands.h:14
+0x0043277B,,src/sound/snd_radverb.cpp:474
+0x00432824,,src/sound/snd_radverb.cpp:475
+0x00438B77,G_FreeEntity,src/game_mp/g_utils_mp.cpp:2050
+0x00438B89,G_FreeEntity,src/game_sp/g_anim_commands_sp.cpp:258
+0x00438BCA,G_FreeEntity,src/game_mp/g_utils_mp.cpp:2090; src/game_sp/g_scr_sp_ai_cmds.cpp:732; src/game_sp/g_sp_ext.h:61
+0x004415D9,,src/game_mp/g_utils_mp.cpp:1273
+0x00441B7D,,src/game_mp/g_utils_mp.cpp:1272; src/game_sp/g_scr_sp_players_x1.cpp:487
+0x00441C2B,,src/game_mp/g_utils_mp.cpp:1335
+0x0044278E,,src/game/actor_scripted.cpp:528; src/game/g_scr_mover.cpp:251
+0x0045A6E8,,src/game_mp/g_main_mp.cpp:3244
+0x0045A940,,src/game_mp/g_main_mp.cpp:3396
+0x0045A9FC,,src/game_mp/g_main_mp.cpp:3396
+0x0045AAF7,G_RunFrame,src/game_sp/g_sp_level_exit.cpp:75
+0x0045AB15,G_RunFrame,src/game_mp/g_main_mp.cpp:3595; src/game_sp/g_sp_level_exit.h:23
+0x00462674,,src/game_sp/g_sp_savegame.cpp:443
+0x004645C4,,src/game/actor_zombie_exposed.cpp:1032
+0x004659C7,,src/game_sp/g_anim_commands_sp.cpp:455
+0x0046ADA4,CG_CreateRagdollObject,src/cgame/cg_scr_sp_client.cpp:381; src/cgame_mp/cg_ents_mp.cpp:2835
+0x0046ADB1,CG_SP_ApplyPhysicsGravity | CG_CreateRagdollObject,src/cgame/cg_scr_sp_client.cpp:367; src/ragdoll/ragdoll.h:175
+0x0046AE0F,,src/cgame/cg_scr_sp_client.cpp:383
+0x0046AE1C,CG_CreateRagdollObject,src/cgame_mp/cg_ents_mp.cpp:2835
+0x0046BDB2,,src/game_sp/g_sp_savegame.h:34
+0x0046BDCB,,src/game_sp/g_sp_savegame.cpp:875; src/game_sp/g_sp_savegame.h:35
+0x0046BDE2,,src/game_sp/g_sp_savegame.h:37
+0x00479050,,src/game_mp/g_utils_mp.cpp:2358
+0x00479C59,,src/game_sp/g_scr_sp_entity.cpp:637
+0x00479CDE,,src/game_sp/g_sp_loadgame.cpp:286
+0x00479CE9,,src/game_sp/g_sp_loadgame.cpp:286
+0x0047C2C2,,src/cgame/cg_sp_client_ext.cpp:161
+0x0047CE80,,src/game_mp/actor_mp.cpp:5228
+0x0047F67E,ClientEndFrame,src/game_mp/g_active_mp.cpp:2523; src/game_sp/g_sp_ext.h:55
+0x0047F6B8,ClientEndFrame,src/game_mp/g_active_mp.cpp:2525; src/game_sp/g_scr_sp_players_x1.cpp:487
+0x0047F6D0,ClientEndFrame,src/game_mp/g_active_mp.cpp:2531
+0x0047F6D4,ClientEndFrame,src/cgame/cg_weapons.cpp:4072
+0x0047F895,ClientEndFrame,src/game_sp/g_scr_sp_players_x1.cpp:450
+0x0047F8A8,,src/game_mp/g_active_mp.cpp:2622
+0x0047F8BF,ClientEndFrame,src/game_mp/g_active_mp.cpp:2622; src/game_sp/g_scr_sp_players_x1.cpp:519; src/game_sp/g_sp_lookat.cpp:4
+0x0048036C,ClientSpawn,src/game_sp/g_scr_sp_players_x1.cpp:71; src/game_sp/g_scr_sp_players_x1.h:16
+0x00484BA1,,src/cgame_mp/cg_predict_mp.cpp:637
+0x00484DC2,,src/game_sp/g_sp_savegame.h:30
+0x00490887,,src/cgame_mp/cg_servercmds_mp.cpp:535
+0x004908B7,,src/cgame_mp/cg_servercmds_mp.cpp:537
+0x004909F9,,src/cgame_mp/cg_servercmds_mp.cpp:599
+0x00490A9E,,src/cgame_mp/cg_servercmds_mp.cpp:596
+0x00490C4A,,src/cgame/cg_scr_sp_client.cpp:366; src/cgame_mp/cg_main_mp.cpp:2920
+0x00491CDB,,src/game_sp/g_sp_save_entity.inl:283; src/game_sp/g_sp_savegame.cpp:568
+0x00491DF5,ReadField,src/game_sp/g_sp_save_entity.inl:136
+0x0049B168,,src/game/actor_zombie_exposed.cpp:560
+0x0049E716,SV_SendMessageToClient,src/game_sp/g_scr_sp_entity.cpp:604; src/game_sp/g_scr_sp_entity.h:28; src/server_mp/sv_snapshot_mp.cpp:2716
+0x0049E724,SV_SendMessageToClient,src/game_sp/g_scr_sp_entity.cpp:604
+0x004A3B92,,src/cgame/cg_sp_hud.cpp:878; src/cgame_mp/cg_main_mp.cpp:493
+0x004A3BC7,,src/cgame/cg_sp_hud.cpp:879; src/cgame_mp/cg_main_mp.cpp:493
+0x004A3D43,,src/client_mp/cl_main_mp.cpp:3980
+0x004A3D51,,src/client_mp/cl_main_mp.cpp:3980
+0x004A4E5D,,src/cgame_mp/cg_anim_commands.cpp:185
+0x004A4E90,,src/cgame_mp/cg_actors_mp.cpp:133; src/cgame_mp/cg_main_mp.cpp:469
+0x004A58A9,,src/cgame/cg_sp_hud.cpp:877; src/cgame_mp/cg_main_mp.cpp:490
+0x004A6527,,src/cgame_mp/cg_main_mp.cpp:477
+0x004A6558,,src/cgame_mp/cg_main_mp.cpp:477
+0x004A65D1,,src/cgame_mp/cg_main_mp.cpp:472
+0x004A6C0B,,src/cgame_mp/cg_main_mp.cpp:1834
+0x004A6D69,,src/cgame_mp/cg_main_mp.cpp:486
+0x004AF8C0,ClientCommand,src/game_mp/g_cmds_mp.cpp:1247; src/game_mp/g_cmds_mp.cpp:1254; src/game_sp/g_sp_ext.cpp:71; src/game_sp/g_sp_levelstart.cpp:438
+0x004B441C,,src/sound/snd_utils.cpp:447
+0x004B447E,,src/sound/snd_utils.cpp:447
+0x004B7AA9,,src/sound/snd_dsp.cpp:200
+0x004B7BA9,,src/sound/snd_dsp.cpp:200
+0x004BC5D5,,src/game_sp/g_sp_savegame.cpp:1312
+0x004C2144,,src/sound/snd_utils.cpp:342
+0x004C777E,,src/game_sp/g_sp_savegame.cpp:444
+0x004C88F3,Com_LoadLevelFastFiles,src/qcommon/common.cpp:339; src/qcommon/common.h:109
+0x004C8919,,src/qcommon/common.cpp:2919
+0x004C8940,,src/game_mp/g_main_mp.cpp:2398; src/qcommon/common.cpp:2961
+0x004C8966,Com_LoadLevelFastFiles,src/game_mp/g_main_mp.cpp:2398; src/qcommon/common.cpp:339; src/qcommon/common.cpp:2961
+0x004CA097,,src/game_sp/g_sp_savegame.cpp:444
+0x004CBC19,,src/qcommon/files.cpp:759
+0x004CBC30,,src/qcommon/files.cpp:759
+0x004CC789,,src/cgame_mp/cg_newDraw_mp.cpp:4048
+0x004CFDAB,,src/game_sp/g_sp_savegame.cpp:444
+0x004DBBFC,,src/qcommon/sv_msg_write.cpp:282
+0x004DBC37,,src/qcommon/sv_msg_write.cpp:283
+0x004E2602,CG_SetHudFadeGroup,src/cgame_mp/cg_servercmds_mp.cpp:712
+0x004E26A3,,src/cgame_mp/cg_servercmds_mp.cpp:737
+0x004E2CDC,,src/sound/snd.cpp:3309
+0x004E2CE8,,src/sound/snd.cpp:3309
+0x004E846E,,src/sound/snd.cpp:3184
+0x004E8476,,src/sound/snd.cpp:3184
+0x004E849B,,src/sound/snd_globals.cpp:22
+0x004E849F,,src/sound/snd.cpp:3185
+0x004E84A9,,src/sound/snd.cpp:3185
+0x004E84D3,,src/sound/snd.cpp:3185
+0x004E84F9,,src/sound/snd.cpp:3185
+0x004E85A8,,src/sound/snd.cpp:3185
+0x004E85B2,,src/sound/snd.cpp:3185
+0x004E8641,,src/sound/snd.cpp:3185
+0x004EFFC9,,src/game_mp/actor_mp.cpp:951
+0x004F4B3A,,src/cgame/cg_weapon_options.cpp:338
+0x004F5B1F,,src/game/actor_scripted.cpp:528
+0x004F5BA5,,src/game_mp/actor_mp.cpp:242
+0x004F5BCC,,src/game_sp/g_sp_lookat.cpp:138
+0x004FA888,,src/cgame/cg_scr_main.cpp:3980
+0x004FD1FD,,src/client_mp/cl_main_mp.cpp:3888
+0x004FD23A,,src/game_sp/g_sp_loadgame.cpp:292
+0x004FD3C8,,src/client_mp/cl_main_mp.cpp:3876; src/client_mp/cl_main_mp.cpp:4283
+0x00500583,,src/sound/snd_globals.cpp:307
+0x00500592,,src/sound/snd_globals.cpp:307
+0x005009A3,,src/game_mp/actor_mp.cpp:5228
+0x00500AC5,,src/game_mp/actor_mp.cpp:5261
+0x00500ADA,,src/game_mp/actor_mp.cpp:5261
+0x00500AF3,,src/game_mp/actor_mp.cpp:5263
+0x00500B2F,Actor_IsDogSpecies,src/game_mp/actor_mp.cpp:5275
+0x00500BAB,,src/game_mp/actor_mp.cpp:5284
+0x0050127F,CG_LinkTransformForEntity,src/cgame/cg_scr_sp_client.cpp:356; src/cgame_mp/cg_animscripted_mp.cpp:167
+0x00502837,G_SetAnimTree,src/game/actor_scripted.cpp:708
+0x00502895,G_SetAnimTree,src/game_sp/g_anim_commands_sp.cpp:257
+0x00503682,,src/game_sp/g_scr_sp_players.cpp:57
+0x0050BF12,,src/game_mp/actor_mp.cpp:2292
+0x0050BFF9,,src/game_mp/actor_mp.cpp:2294
+0x0050C006,,src/game_mp/actor_mp.cpp:2293
+0x0050C015,,src/game_mp/actor_mp.cpp:2293
+0x0050C08D,,src/game_mp/actor_mp.cpp:2294
+0x0050C0AE,,src/game_mp/actor_mp.cpp:2292
+0x0050C0C1,,src/game_mp/actor_mp.cpp:2327
+0x0050C125,Actor_KillAnimScript,src/game_mp/actor_mp.cpp:2367
+0x0050C1F0,C_m_clearphysicsgravity,src/cgame/cg_scr_sp_client.cpp:441
+0x0050F05B,SV_SpawnServer,src/game_sp/g_sp_loadgame.cpp:119
+0x0050F120,,src/server_mp/sv_init_mp.cpp:565
+0x0051700D,,src/client_mp/cl_cgame_mp.cpp:1285
+0x00517705,,src/game_mp/g_spawn_mp.cpp:667
+0x00517711,,src/game_mp/g_spawn_mp.cpp:667
+0x005177DF,,src/game_sp/g_scr_sp_entity.cpp:1611
+0x0051B0B3,CL_InitCGame,src/game_sp/g_sp_loadgame.cpp:119
+0x0051B8A4,,src/live/live_win.cpp:1153
+0x0051E972,,src/game_mp/g_main_mp.cpp:832
+0x0051E977,,src/game_sp/g_sp_loadgame.cpp:128
+0x0051E98A,,src/game_mp/g_main_mp.cpp:833; src/game_sp/g_sp_loadgame.cpp:126
+0x0051E9A5,,src/game_mp/g_main_mp.cpp:847; src/game_sp/g_sp_levelstart.cpp:86
+0x0051E9B7,,src/game_mp/g_main_mp.cpp:834; src/game_sp/g_sp_loadgame.cpp:128
+0x0051E9BF,,src/game_mp/g_main_mp.cpp:832
+0x0051E9CE,,src/game_sp/g_sp_level_exit.cpp:27
+0x0051E9EA,,src/game_mp/g_main_mp.cpp:854
+0x0051EA17,,src/game_mp/g_main_mp.cpp:854
+0x0051EA9F,,src/game_mp/g_main_mp.cpp:895
+0x0051EACF,,src/game_mp/g_main_mp.cpp:902
+0x0051EB1B,,src/game_mp/g_main_mp.cpp:895
+0x0051EC5B,,src/game_mp/g_main_mp.cpp:1007
+0x0051EC7F,,src/game_sp/g_sp_savegame.cpp:875
+0x0051EEA6,,src/game_mp/g_main_mp.cpp:1111
+0x0051EF4D,,src/game_mp/g_main_mp.cpp:1176
+0x00523649,,src/EffectsCore/fx_draw.cpp:77
+0x005236B8,,src/EffectsCore/fx_draw.cpp:77
+0x00523724,,src/EffectsCore/fx_draw.cpp:78
+0x00523788,,src/EffectsCore/fx_draw.cpp:78
+0x00525BB4,,src/cgame_mp/cg_anim_commands.cpp:99
+0x0052F098,,src/cgame/cg_sp_credits.cpp:69
+0x005340A8,,src/game_sp/g_sp_savegame.cpp:444
+0x00534B50,,src/game_sp/g_sp_savegame.cpp:223
+0x00539D24,,src/game/actor_zombie_exposed.cpp:1901
+0x00539DDF,,src/game/actor_zombie_exposed.cpp:1901
+0x0053D8CB,CG_SetNextSnap,src/cgame_mp/cg_actor_model_state.cpp:104; src/game_sp/g_actor_model_state.cpp:43
+0x0053DAE6,,src/cgame_mp/cg_actor_model_state.cpp:104
+0x0053DC79,,src/cgame_mp/cg_predict_mp.cpp:637
+0x005406B9,,src/game_mp/g_combat_mp.cpp:576
+0x00540822,,src/game_mp/g_combat_mp.cpp:737
+0x0054090E,,src/game_mp/g_combat_mp.cpp:457
+0x00540916,G_Damage,src/game_mp/g_combat_mp.cpp:601; src/game_sp/g_sp_client.cpp:363; src/game_sp/g_sp_client.cpp:1056; src/game_sp/g_sp_headless_replay.cpp:389
+0x00545D60,,src/game_sp/g_sp_loadgame.cpp:171
+0x00545EC3,,src/sound/snd.cpp:3389
+0x00545ECF,,src/sound/snd.cpp:3389
+0x00549278,,src/clientscript/cscr_save.cpp:504
+0x0054BBEC,,src/game_sp/g_sp_levelstart.cpp:454
+0x0054C5B4,,src/cgame_mp/cg_anim_commands.cpp:138
+0x0054C663,,src/game_sp/g_sp_loadgame.cpp:122
+0x0054C66A,,src/game_sp/g_sp_loadgame.cpp:122
+0x0055071A,,src/cgame/cg_sp_credits.cpp:185
+0x00551FC0,ClientEvents,src/game_mp/g_active_mp.cpp:654
+0x00551FF3,ClientEvents,src/game_mp/g_active_mp.cpp:654
+0x00552237,,src/game_mp/g_active_mp.cpp:602; src/game_sp/g_scr_sp_players.cpp:483
+0x0055DC31,,src/game_sp/g_sp_player_state.cpp:184
+0x00563C5E,,src/cgame/cg_sp_hud.cpp:926; src/cgame_mp/cg_consolecmds_mp.cpp:127
+0x00563C75,,src/cgame/cg_sp_hud.cpp:945; src/cgame_mp/cg_consolecmds_mp.cpp:127
+0x0057B224,,src/sound/snd.cpp:1921; src/sound/snd_local.cpp:50; src/sound/snd_public_async.cpp:72
+0x0057C032,,src/sound/snd_radverb.cpp:131
+0x0057C05B,,src/sound/snd_radverb.cpp:131
+0x0057C05F,,src/sound/snd_radverb.cpp:132
+0x0057C065,,src/sound/snd_radverb.cpp:212
+0x0057C078,,src/sound/snd_radverb.cpp:212
+0x0057C37E,,src/sound/snd_radverb.cpp:175
+0x0057C41F,,src/sound/snd_radverb.cpp:175
+0x0057DDED,,src/game_sp/g_sp_loadgame.cpp:414; src/server_mp/sv_ccmds_mp.cpp:249
+0x005812E4,,src/cgame_mp/cg_actors_mp.cpp:336
+0x005813C3,,src/cgame_mp/cg_actors_mp.cpp:336
+0x005848A7,,src/game/actor_aim.cpp:171
+0x005848E2,,src/game/actor_aim.cpp:171
+0x00585329,,src/ui_mp/ui_main_mp.cpp:2639
+0x005853A0,,src/qcommon/common.cpp:3161
+0x0058540D,,src/qcommon/common.cpp:3161
+0x00587BA8,,src/client/cl_keys.cpp:2147
+0x00587BF6,,src/client/cl_keys.cpp:2202
+0x0058CC9B,,src/sound/snd_globals.cpp:293
+0x0058CCAB,,src/sound/snd_globals.cpp:293
+0x00591315,,src/game_sp/g_scr_sp_players_x1.cpp:772
+0x0059176A,,src/client_mp/cl_main_mp.cpp:3849
+0x005919CD,,src/client_mp/cl_main_mp.cpp:3998
+0x005926C6,,src/sound/snd.cpp:3483
+0x005926CE,,src/sound/snd.cpp:3483
+0x005955C9,BG_SetShellShockParmsFromDvars,src/bgame/bg_misc.cpp:3655
+0x005955FC,BG_SetShellShockParmsFromDvars,src/bgame/bg_misc.cpp:3655
+0x00599F37,,src/game_sp/g_sp_savegame.h:31
+0x00599F41,,src/game_sp/g_sp_savegame.h:41
+0x0059F096,,src/qcommon/sv_msg_write.cpp:282
+0x0059F0C8,,src/qcommon/sv_msg_write.cpp:283
+0x005A6BC8,,src/cgame/cg_sound.cpp:340
+0x005A9F18,,src/sound/snd.cpp:4294
+0x005AA4C2,CG_ActionSlotDown_f,src/cgame/cg_weapons.cpp:4610
+0x005AA528,,src/cgame/cg_weapons.cpp:4621
+0x005AA5B8,,src/cgame/cg_weapons.cpp:4650
+0x005BB60A,,src/bgame/bg_slidemove.cpp:2424
+0x005BBABD,,src/sound/snd_globals.cpp:23
+0x005BBADD,,src/sound/snd.cpp:1919
+0x005BBB3D,,src/sound/snd.cpp:1920
+0x005BBB4A,,src/sound/snd_public_async.cpp:72
+0x005BBB4F,,src/sound/snd.cpp:1919
+0x005BBBC2,,src/sound/snd.cpp:1944
+0x005BBC5F,SND_Limit,src/sound/snd.cpp:1972
+0x005BBD6F,,src/sound/snd.cpp:2046
+0x005BBD89,,src/sound/snd.cpp:2046
+0x005C0312,SV_PacketEvent,src/server_mp/sv_main_mp.cpp:909
+0x005C0318,,src/server/server.h:148
+0x005C31AB,,src/game_sp/g_sp_loadgame.h:17; src/server_mp/sv_init_mp.cpp:699
+0x005C37B7,,src/cgame_mp/cg_view_mp.cpp:4563
+0x005C37C8,,src/cgame_mp/cg_view_mp.cpp:4563
+0x005C38BF,,src/client_mp/cl_main_mp.cpp:5023
+0x005C3B0A,,src/cgame_mp/cg_view_mp.cpp:4634
+0x005C3B8C,,src/cgame_mp/cg_view_mp.cpp:4675
+0x005C3B9A,CG_DrawActiveFrame,src/cgame/cg_sp_servercmds.cpp:76; src/cgame_mp/cg_view_mp.cpp:4675
+0x005C7724,,src/cgame/cg_sp_hud.cpp:49
+0x005C77C7,,src/cgame/cg_sp_hud.cpp:49; src/cgame_mp/cg_scoreboard_mp.cpp:1938
+0x005C7860,,src/cgame/cg_sp_hud.cpp:25
+0x005C78C9,,src/cgame/cg_sp_hud.cpp:35
+0x005C7986,,src/cgame/cg_sp_hud.cpp:35
+0x005C7A4C,,src/qcommon/common.cpp:1574
+0x005C7AD9,,src/qcommon/common.cpp:1574
+0x005C7AE6,,src/cgame/cg_sp_hud.cpp:25
+0x005C8346,,src/universal/com_files.cpp:2483
+0x005CB73F,,src/qcommon/msg_anim_commands.cpp:134
+0x005DA3AF,,src/sound/snd.cpp:2296
+0x005DA3F4,,src/sound/snd.cpp:2297
+0x005E64A6,,src/qcommon/common.cpp:2342
+0x005EB901,,src/game/actor_scripted.cpp:70
+0x005EBA72,,src/game/actor.h:47; src/game_sp/actor_sp_ext.cpp:81
+0x005EC074,,src/game_sp/g_scr_sp_entity.cpp:424
+0x005EC089,,src/game_sp/g_scr_sp_entity.cpp:424
+0x005F9A3E,,src/cgame_mp/cg_actors_mp.cpp:252
+0x005F9A85,,src/cgame_mp/cg_actors_mp.cpp:252
+0x005FA63C,,src/clientscript/cscr_save.cpp:80
+0x005FDE7C,G_m_startragdoll,src/game_sp/g_scr_sp_ai_cmds.cpp:145
+0x00603889,Player_UpdateCursorHints,src/game_mp/player_use_mp.cpp:408; src/game_sp/g_scr_sp_entity.cpp:1471; src/game_sp/g_scr_sp_entity.h:30
+0x00604894,,src/game_sp/g_anim_commands_sp.cpp:441
+0x006048E0,,src/game_sp/g_anim_commands_sp.cpp:456
+0x006048E6,,src/game_mp/g_main_mp.cpp:3246; src/game_sp/g_anim_commands_sp.cpp:40; src/game_sp/g_anim_commands_sp.cpp:435
+0x00607862,,src/game_mp/g_main_mp.cpp:2577
+0x0060786E,,src/game_mp/g_main_mp.cpp:2577
+0x00607945,,src/game_mp/g_main_mp.cpp:2571
+0x00608EEB,,src/sound/snd_bank.cpp:553
+0x00608F86,,src/sound/snd_bank.cpp:573
+0x00608FDF,,src/sound/snd_bank.cpp:573
+0x0060C64E,,src/game_mp/g_utils_mp.cpp:1405
+0x006115D5,,src/game_mp/g_client_script_cmd_mp.cpp:398
+0x00618D71,SV_Frame,src/game_sp/g_sp_loadgame.cpp:172; src/game_sp/g_sp_loadgame.h:5
+0x00618D7A,SV_Frame,src/game_sp/g_sp_loadgame.h:39; src/server_mp/sv_main_mp.cpp:1524
+0x0061F665,GamerProfile_UpdateDvarsFromProfile,src/qcommon/common.cpp:2328; src/win32/win_gamerprofile.cpp:227
+0x0061F6B8,GamerProfile_UpdateDvarsFromProfile,src/qcommon/common.cpp:2328; src/win32/win_gamerprofile.cpp:227
+0x00621FDE,BG_EvaluateTrajectory,src/bgame/bg_misc.cpp:2508; src/universal/q_shared.h:430
+0x00623CB4,CG_UpdateCameraMode,src/cgame/cg_camera.cpp:664
+0x00623CBB,CG_UpdateCameraMode,src/cgame_mp/cg_main_mp.cpp:488
+0x00623CC6,,src/cgame/cg_camera.cpp:703
+0x00623F51,CG_OutOfAmmoChange,src/cgame/cg_weapons.cpp:4199
+0x00625275,,src/game/actor_scripted.cpp:641
+0x006252FE,,src/game/actor_scripted.cpp:641
+0x0062530C,,src/game/actor_scripted.cpp:658; src/game_sp/g_sp_levelstart.cpp:204
+0x00625317,,src/game/actor_scripted.cpp:660
+0x0062DA7A,,src/qcommon/common.cpp:637
+0x0062DACE,,src/qcommon/common.cpp:639
+0x00631E1F,DB_LoadXAssets,src/database/db_registry.cpp:3454
+0x00631E58,DB_LoadXAssets,src/database/db_registry.cpp:3454
+0x00631E8F,DB_LoadXAssets,src/database/db_registry.cpp:3454
+0x00632330,DB_LoadXAssets,src/database/db_registry.cpp:3529
+0x006323CF,DB_LoadXAssets,src/database/db_registry.cpp:3529
+0x0063510D,,src/bgame/bg_misc.cpp:2695
+0x00642B8A,,src/game/actor_corpse.cpp:850
+0x00642BA6,,src/game/actor_corpse.cpp:864
+0x0064B7E3,CG_EntityEvent,src/cgame/cg_event.cpp:802
+0x0064B8E3,CG_EntityEvent,src/cgame/cg_event.cpp:820
+0x0064D63D,,src/cgame/cg_event.cpp:1803
+0x0064DA37,,src/cgame/cg_event.cpp:1813
+0x0064F83E,,src/cgame/cg_sp_hud.cpp:873
+0x0064F938,,src/cgame_mp/cg_main_mp.cpp:2981
+0x0065082A,,src/cgame/cg_scr_sp_client.cpp:368
+0x006531B2,,src/universal/memfile.cpp:137; src/universal/memfile.cpp:328
+0x00655B1A,,src/cgame_mp/cg_draw_mp.cpp:457
+0x00655B5C,,src/cgame_mp/cg_draw_mp.cpp:457
+0x00655B5F,,src/cgame_mp/cg_draw_mp.cpp:341; src/cgame_mp/cg_draw_mp.cpp:462
+0x00655B80,,src/cgame_mp/cg_draw_mp.cpp:452
+0x00655CF1,,src/cgame_mp/cg_draw_mp.cpp:531
+0x00655CF6,,src/cgame/cg_sp_hud.cpp:954
+0x00655D0E,,src/cgame/cg_sp_hud.cpp:954
+0x00656117,,src/game/g_client_fields.cpp:1044
+0x0065E8F6,,src/bgame/bg_misc.cpp:1094
+0x0065E9C5,,src/bgame/bg_misc.cpp:1094
+0x006607E5,BG_RegisterDvars,src/bgame/bg_misc.cpp:28
+0x00668AEA,,src/cgame/cg_sp_servercmds.cpp:352
+0x00669A38,,src/cgame/cg_sp_client_ext.cpp:160
+0x00669AA3,,src/cgame/cg_sp_client_ext.cpp:160
+0x006729BE,,src/sound/snd.cpp:4028
+0x00672A5B,,src/sound/snd.cpp:4028
+0x00672B36,,src/sound/snd.cpp:4028
+0x00672CC8,,src/sound/snd.cpp:3906
+0x00672E07,,src/sound/snd.cpp:3906
+0x00672F68,,src/sound/snd.cpp:4027
+0x00672FAF,,src/sound/snd.cpp:4027
+0x00673048,,src/sound/snd.cpp:4029
+0x006732C5,,src/sound/snd.cpp:4029
+0x0067334B,,src/sound/snd.cpp:4029
+0x006776ED,CG_AddViewWeapon,src/cgame/cg_weapons.cpp:3752
+0x00679007,,src/qcommon/common.cpp:3180
+0x0067E41A,CL_WritePacket,src/client_mp/cl_input_mp.cpp:290; src/server/server.h:149
+0x0067F6EA,CG_Player,src/cgame_mp/cg_players_mp.cpp:719; src/gfx_d3d/r_dvars.cpp:180
+0x00682025,,src/game/g_weapon.cpp:760
+0x00685B9D,,src/cgame_mp/cg_actors_mp.cpp:406
+0x0068B6EA,,src/sound/snd.cpp:3086
+0x0068B71A,,src/sound/snd.cpp:3086
+0x0068B731,,src/sound/snd.cpp:3087
+0x0068B799,,src/sound/snd.cpp:3087
+0x0068D5D1,,src/ui/ui_main.cpp:3645; src/ui/ui_shared.cpp:8947
+0x0068E96D,,src/game/pathnode.cpp:2336
+0x0068E9B6,,src/game/pathnode.cpp:2337
+0x0068EA58,,src/game/pathnode.cpp:2358
+0x0068EBC0,,src/game/pathnode.cpp:2358
+0x0069028C,,src/cgame_mp/cg_draw_mp.cpp:246
+0x00690296,,src/cgame_mp/cg_draw_mp.cpp:246
+0x00698265,,src/game_mp/g_main_mp.cpp:828
+0x006982DF,,src/game_sp/g_sp_levelstart.cpp:76
+0x00698364,,src/game_sp/g_sp_levelstart.cpp:76
+0x00698450,,src/game_sp/g_sp_loadgame.cpp:430
+0x006984CB,,src/game_sp/g_sp_loadgame.cpp:430
+0x006984EF,BlackOpsZombie,src/server_mp/sv_init_mp.cpp:991
+0x00698505,BlackOpsZombie,src/server_mp/sv_init_mp.cpp:991
+0x00698579,,src/qcommon/common.cpp:2953; src/server_mp/sv_init_mp.cpp:966
+0x006986D8,,src/game_sp/g_sp_levelstart.cpp:51
+0x0069ACD5,,src/client_mp/cl_main_mp.cpp:3890
+0x0069AD0F,,src/client_mp/cl_main_mp.cpp:3890
+0x0069D549,ClientEndFrame,src/game_mp/g_active_mp.cpp:2590
+0x0069D5A3,ClientThink_real,src/game_mp/g_active_mp.cpp:1397; src/game_sp/g_sp_ext.h:55
+0x0069D61E,ClientThink_real,src/game_mp/g_active_mp.cpp:1436; src/game_mp/g_active_mp.cpp:2602
+0x006B696F,,src/gfx_d3d/r_init.cpp:874
+0x006B6995,R_StoreWindowSettings,manual
+0x006B6BED,,src/gfx_d3d/r_scene.cpp:3256
+0x006B6E04,,src/gfx_d3d/r_init.cpp:132
+0x006B6E45,,src/gfx_d3d/r_init.cpp:132; src/gfx_d3d/r_init.cpp:134
+0x006B78BA,,src/gfx_d3d/r_init.cpp:293
+0x006CB96D,,src/gfx_d3d/r_dvars.h:483
+0x006CB983,R_RegisterDvars,src/gfx_d3d/r_dvars.cpp:1450; src/gfx_d3d/r_dvars.h:481
+0x006CE2BF,,src/gfx_d3d/r_dvars.cpp:2671
+0x006CE2D2,,src/gfx_d3d/r_dvars.cpp:2671
+0x006CE2EA,,src/gfx_d3d/r_dvars.cpp:2678
+0x006D265F,RB_StandardDrawCommands,src/gfx_d3d/r_dvars.cpp:2682; src/gfx_d3d/rb_draw3d.cpp:700; src/gfx_d3d/rb_draw3d.cpp:849
+0x006D26EC,,src/gfx_d3d/rb_draw3d.cpp:700
+0x006D78E7,,src/gfx_d3d/r_init.cpp:293
+0x006D7B25,,src/gfx_d3d/r_dvars.cpp:2681; src/gfx_d3d/r_rendercmds.cpp:1968
+0x006D90F0,,src/gfx_d3d/r_cinematic.cpp:980
+0x006E32B0,,src/gfx_d3d/rb_corona.cpp:215
+0x006E32D8,,src/gfx_d3d/rb_corona.cpp:215
+0x006E3300,,src/gfx_d3d/rb_corona.cpp:215
+0x006EB267,,src/gfx_d3d/rb_backend.cpp:5272
+0x006EB285,,src/gfx_d3d/rb_backend.cpp:5272
+0x006EB3A8,,src/gfx_d3d/rb_backend.cpp:5374; src/win32/win_main.cpp:163
+0x006EB4C2,,src/gfx_d3d/rb_backend.cpp:5387
+0x006EB4E8,,src/gfx_d3d/rb_backend.cpp:5387
+0x006EBAB3,RB_EndSceneRendering,src/client_mp/cl_main_mp.cpp:5025
+0x006EBE62,,src/gfx_d3d/rb_backend.cpp:5845
+0x006EBE8E,,src/gfx_d3d/rb_backend.cpp:5845
+0x006EBFBB,,src/gfx_d3d/rb_backend.cpp:5847
+0x006EBFC5,,src/gfx_d3d/rb_backend.cpp:5845
+0x006EC362,,src/gfx_d3d/rb_backend.cpp:6209
+0x006EC37A,,src/gfx_d3d/rb_backend.cpp:6209
+0x006EC58A,,src/gfx_d3d/rb_backend.cpp:6332
+0x006EC5AB,,src/gfx_d3d/rb_backend.cpp:6333
+0x006F8E31,R_StreamUpdate_ReadTextures,src/gfx_d3d/r_stream.cpp:236; src/gfx_d3d/r_stream.cpp:928
+0x006F9064,,src/gfx_d3d/r_stream.cpp:336
+0x006F90D0,,src/gfx_d3d/r_stream.cpp:336
+0x006F910D,,src/gfx_d3d/r_stream.cpp:338
+0x006F9BA0,R_Stream_Sync,src/gfx_d3d/r_stream.cpp:927
+0x006F9BE3,R_Stream_Sync,src/gfx_d3d/r_stream.cpp:927
+0x00723783,,src/gfx_d3d/rb_sky.cpp:421
+0x007237B7,,src/gfx_d3d/rb_sky.cpp:421
+0x00723A91,,src/gfx_d3d/rb_sky.cpp:698
+0x00724ADF,,src/gfx_d3d/r_state.cpp:3128
+0x00732AAE,RB_FlameFX,src/gfx_d3d/r_dvars.cpp:1448; src/gfx_d3d/rb_postfx.cpp:2256
+0x00734125,,src/gfx_d3d/rb_postfx.cpp:2908
+0x00735B64,,src/gfx_d3d/r_sky.cpp:283
+0x00735D04,,src/gfx_d3d/r_sky.cpp:283
+0x00739ABE,,src/gfx_d3d/rb_imagefilter.cpp:255
+0x00755AF3,,src/aim_assist/aim_assist.cpp:100
+0x00757EEF,,src/aim_assist/aim_target.cpp:318
+0x0075E33F,,src/bgame/bg_pmove.cpp:3610
+0x0075F275,BG_CheckProneTurned,src/bgame/bg_pmove.cpp:24
+0x0075F692,,src/bgame/bg_pmove.cpp:1338
+0x0075F9F5,PM_UpdateProneAngles,src/bgame/bg_pmove.cpp:25
+0x0075FA57,PM_UpdateProneAngles,src/bgame/bg_pmove.cpp:25
+0x0075FB30,PM_UpdateProneAngles,src/bgame/bg_pmove.cpp:25
+0x0076054B,,src/bgame/bg_pmove.cpp:3053
+0x0076058D,,src/bgame/bg_pmove.cpp:3061; src/game_sp/g_sp_player_state.cpp:60
+0x00761CC7,,src/bgame/bg_pmove.cpp:3442
+0x00762181,PM_UpdateStance,src/bgame/bg_pmove.cpp:4025
+0x0076222C,PM_UpdateStance,src/bgame/bg_pmove.cpp:4025
+0x00766C12,,src/bgame/bg_weapons.cpp:3545
+0x0076919D,,src/bgame/bg_weapons.cpp:2402
+0x0076969A,,src/bgame/bg_weapons.cpp:2675
+0x0076AAC8,PM_Weapon_CookOff,src/bgame/bg_weapons.cpp:4316
+0x0076AB02,PM_Weapon_CookOff,src/bgame/bg_weapons.cpp:4316
+0x0076C90C,,src/bgame/bg_weapons_view.cpp:995
+0x0076C9BC,,src/bgame/bg_weapons_view.cpp:995
+0x0076CD5E,,src/bgame/bg_weapons_view.cpp:180
+0x0076E32E,BG_CalculateViewMovement_IdleAngles,src/bgame/bg_weapons_view.cpp:1400
+0x0076E343,BG_CalculateViewMovement_IdleAngles,src/bgame/bg_weapons_view.cpp:1400
+0x0076E350,,src/bgame/bg_weapons_view.cpp:1402
+0x0076E3AE,,src/bgame/bg_weapons_view.cpp:1402
+0x007725D8,,src/cgame/cg_sp_servercmds.cpp:292
+0x00773E5C,,src/cgame/cg_draw_reticles.cpp:731
+0x007758B0,,src/cgame_mp/cg_ents_mp.cpp:1144
+0x00775940,,src/cgame_mp/cg_ents_mp.cpp:1157
+0x00775D94,CG_StartFx,src/cgame_mp/cg_ents_mp.cpp:2697
+0x00775D9C,CG_StartFx,src/gfx_d3d/r_dvars.cpp:181
+0x00777117,CG_Missile,src/cgame_mp/cg_ents_mp.cpp:4319
+0x0077C92D,CG_DrawCursorhint,src/cgame_mp/cg_newDraw_mp.cpp:4935
+0x0077C94F,CG_DrawCursorhint,src/cgame_mp/cg_newDraw_mp.cpp:4935
+0x00787F0C,,src/cgame/cg_scr_main.cpp:6585
+0x00788A21,,src/cgame/cg_scr_main.cpp:7120
+0x0078DB45,CG_DeployServerCommand,src/cgame_mp/cg_servercmds_mp.cpp:1059
+0x0078DD51,,src/cgame/cg_sp_servercmds.cpp:302; src/cgame_mp/cg_servercmds_mp.cpp:952
+0x0078DF07,,src/cgame/cg_sp_servercmds.cpp:238; src/cgame_mp/cg_servercmds_mp.cpp:946
+0x0078E235,,src/cgame/cg_sp_servercmds.cpp:328; src/cgame_mp/cg_servercmds_mp.cpp:949
+0x0078E2B5,,src/cgame/cg_sp_servercmds.cpp:124; src/cgame_mp/cg_servercmds_mp.cpp:941
+0x0078E464,,src/cgame/cg_sp_servercmds.cpp:364; src/cgame_mp/cg_servercmds_mp.cpp:948
+0x0078E4D9,,src/cgame/cg_sp_servercmds.cpp:351; src/cgame_mp/cg_servercmds_mp.cpp:951
+0x0078E501,,src/cgame/cg_sp_servercmds.cpp:53; src/cgame_mp/cg_servercmds_mp.cpp:939
+0x0078E512,,src/cgame/cg_sp_servercmds.cpp:44; src/cgame_mp/cg_servercmds_mp.cpp:938
+0x0078E6A2,,src/cgame/cg_sp_servercmds.cpp:138; src/cgame_mp/cg_servercmds_mp.cpp:942
+0x0078E6B2,,src/cgame/cg_sp_servercmds.cpp:144; src/cgame_mp/cg_servercmds_mp.cpp:943
+0x0078E6FB,,src/cgame/cg_sp_servercmds.cpp:163; src/cgame_mp/cg_servercmds_mp.cpp:945
+0x0078E73F,,src/cgame/cg_sp_servercmds.cpp:153; src/cgame_mp/cg_servercmds_mp.cpp:944
+0x0078E930,,src/cgame/cg_sp_servercmds.cpp:3
+0x0078EE63,,src/cgame/cg_shellshock.cpp:526
+0x0079217B,,src/cgame_mp/cg_view_mp.cpp:4461
+0x00792316,,src/cgame_mp/cg_view_mp.cpp:3016
+0x00792323,,src/cgame/cg_camera.cpp:704
+0x00794212,,src/cgame_mp/cg_view_mp.cpp:2076; src/cgame_mp/cg_view_mp.cpp:2272
+0x00794425,CG_CalcViewValues,src/cgame/cg_sp_client_ext.cpp:195
+0x00796C26,,src/cgame/cg_weapons.cpp:622
+0x00796C6B,,src/cgame/cg_weapons.cpp:621
+0x00796C71,,src/cgame/cg_weapons.cpp:622; src/cgame/cg_weapons.cpp:949
+0x00797F4F,,src/cgame/cg_weapons.cpp:3829
+0x00798313,,src/game_mp/g_active_mp.cpp:2532
+0x00798A42,CG_PlayImpactFx,src/game_sp/g_scr_sp_entity.cpp:2087
+0x00798F8A,,src/game_mp/g_active_mp.cpp:2532
+0x0079A731,ToggleWeaponAltMode,src/cgame/cg_weapons.cpp:4676
+0x007A149D,UI_UpdateTime,src/client_mp/cl_main_mp.cpp:3172
+0x007A15C5,UI_UpdateTime,src/client_mp/cl_main_mp.cpp:3172
+0x007A17DE,SCR_UpdateFrame,src/client_mp/cl_scrn_mp.cpp:514
+0x007A1830,SCR_UpdateFrame,src/client_mp/cl_scrn_mp.cpp:514
+0x007A30FC,,src/database/db_registry.cpp:2786
+0x007A310E,,src/database/db_registry.cpp:2786
+0x007A32F2,,src/database/db_registry.cpp:502
+0x007B0237,,src/EffectsCore/fx_draw.cpp:78
+0x007B89EB,,src/EffectsCore/fx_update.cpp:2222
+0x007BBF8E,,src/game_sp/actor_sp_ext.cpp:162
+0x007BD8E7,,src/game/actor_zombie_exposed.cpp:3850
+0x007BD98D,,src/game/actor_zombie_exposed.cpp:3849
+0x007BF4DC,Actor_IsDogSpecies,src/game/actor_corpse.cpp:401
+0x007CAC7F,,src/game_sp/actor_sp_ext.cpp:71
+0x007CE6E5,,src/game/actor_script_cmd.cpp:2466
+0x007CE72E,,src/game/actor_script_cmd.cpp:2466
+0x007CE764,,src/game_mp/g_combat_mp.cpp:938
+0x007CE7A5,,src/game/actor_script_cmd.cpp:2500; src/game/actor_script_cmd.cpp:2547; src/game_mp/g_combat_mp.cpp:956
+0x007CE7EE,,src/game_mp/g_combat_mp.cpp:956
+0x007CE812,,src/game/actor_script_cmd.cpp:2471; src/game_mp/actor_mp.cpp:2317
+0x007CE84B,,src/game/actor_script_cmd.cpp:2473
+0x007CE863,,src/game/actor_script_cmd.cpp:2474
+0x007CE899,,src/game/actor_script_cmd.cpp:2472
+0x007CE8D5,,src/game/actor_script_cmd.cpp:2472
+0x007D0F0B,Actor_ThreatFromAttackerCount,src/game/actor_threat.cpp:449
+0x007D110D,,src/game/actor_threat.cpp:446
+0x007D1112,,src/game/actor_threat.cpp:447
+0x007D3EC2,,src/game/bullet.cpp:1012
+0x007D4BA9,G_UpdateClientInfo,src/cgame/cg_camera.cpp:705; src/game_mp/g_active_mp.cpp:2422
+0x007D4D98,,src/game_sp/g_anim_commands_sp.cpp:231
+0x007D6109,,src/game_mp/g_client_script_cmd_mp.cpp:524
+0x007D757F,,src/game_sp/g_scr_sp_entity.cpp:1581
+0x007DA1A7,Actor_CreateCorpse,src/game/actor_corpse.cpp:773
+0x007DADB9,,src/game_mp/g_client_script_cmd_mp.cpp:4126
+0x007DAE90,,src/game_mp/g_client_script_cmd_mp.cpp:4126
+0x007E0119,Actor_OrientCorpseToGround,src/game/g_items.cpp:1872
+0x007E0126,Actor_OrientCorpseToGround,src/game/g_items.cpp:1872
+0x007E0C8B,,src/game_sp/g_sp_level_exit.cpp:23
+0x007E0E58,,src/game_sp/g_sp_levelstart.cpp:42
+0x007E0E76,,src/game_sp/g_sp_levelstart.cpp:42
+0x007E0F9D,,src/game_mp/g_main_mp.cpp:1319; src/game_sp/g_sp_levelstart.cpp:46; src/qcommon/common.h:113
+0x007E10AD,,src/game_sp/actor_sp_ext.cpp:75
+0x007E15EB,,src/game_sp/actor_sp_ext.cpp:73
+0x007E167F,,src/game_sp/g_sp_level_exit.cpp:24
+0x007E1AA6,,src/game_mp/g_main_mp.cpp:1262
+0x007E2658,AI_RegisterDvars_B,src/game_sp/actor_sp_ext.cpp:71
+0x007E283F,,src/game_sp/g_anim_commands_sp.cpp:261
+0x007E7635,,src/game/g_missile.cpp:2558
+0x007E9F0A,,src/game_sp/g_sp_save_entity.inl:202; src/game_sp/g_sp_savegame.cpp:536
+0x007EA034,,src/game_sp/g_sp_save_entity.inl:136
+0x007EA3D8,,src/game_sp/g_sp_save_client.inl:48
+0x007EA4AD,,src/game_sp/g_sp_save_client.inl:48
+0x007EA67B,,src/game_sp/g_anim_commands_sp.cpp:189; src/game_sp/g_anim_commands_sp.cpp:321
+0x007EC5DF,,src/game_sp/g_sp_save_client.inl:96
+0x007EC657,,src/game_sp/g_sp_save_client.inl:96
+0x007EC67A,,src/game_sp/g_sp_save_client.inl:102
+0x007EC79C,,src/game_sp/g_sp_save_actor.inl:96
+0x007EC7A0,,src/game_sp/g_sp_save_actor.inl:117
+0x007EC7AF,,src/game_sp/g_sp_save_actor.inl:119
+0x007EC7B6,,src/game_sp/g_sp_save_actor.inl:77; src/game_sp/g_sp_save_actor.inl:118
+0x007EC902,,src/game_sp/g_sp_save_actor.inl:77; src/game_sp/g_sp_save_actor.inl:119
+0x007EC90A,,src/game_sp/g_sp_save_actor.inl:122
+0x007EC922,,src/game_sp/g_sp_save_actor.inl:117
+0x007EC97D,,src/game_sp/g_sp_save_vehicle.inl:52
+0x007EC984,,src/game_sp/g_sp_save_vehicle.inl:70
+0x007EC989,,src/game_sp/g_sp_save_vehicle.inl:36
+0x007ECA97,,src/game_sp/g_sp_save_vehicle.inl:36
+0x007ECB36,,src/game_sp/g_sp_save_vehicle.inl:36; src/game_sp/g_sp_save_vehicle.inl:70
+0x007ECB6C,,src/game_sp/g_sp_savegame.cpp:934
+0x007ECBA4,,src/game_sp/g_sp_savegame.cpp:934
+0x007ECBC5,,src/game_sp/g_sp_savegame.cpp:813
+0x007ECC12,G_LoadGame,src/game_sp/g_sp_savegame.cpp:440
+0x007ECC37,,src/game_sp/g_sp_player_state.cpp:196
+0x007ECD37,,src/game_sp/g_sp_savegame.cpp:852
+0x007ECE0C,,src/game_sp/g_sp_levelstart.cpp:85
+0x007ECE2A,,src/game_sp/g_sp_savegame.cpp:813
+0x007ECE30,,src/game_sp/g_sp_savegame.cpp:961
+0x007ECE52,,src/game_sp/g_sp_savegame.cpp:972
+0x007ECE58,,src/game_sp/g_sp_savegame.cpp:973
+0x007ECE60,,src/game_sp/g_sp_savegame.cpp:652
+0x007ECED8,,src/game_sp/g_sp_savegame.cpp:980
+0x007ECEDD,,src/game_sp/g_sp_savegame.cpp:981
+0x007ECF38,,src/game_sp/g_sp_savegame.cpp:710
+0x007ECF87,,src/game_sp/g_sp_savegame.cpp:983
+0x007ECFA2,,src/game_sp/g_sp_savegame.cpp:710
+0x007ECFA6,,src/game_sp/g_sp_save_actor.inl:165; src/game_sp/g_sp_savegame.cpp:984
+0x007ECFD0,,src/game_sp/g_sp_save_actor.inl:3; src/game_sp/g_sp_save_actor.inl:143; src/game_sp/g_sp_save_actor.inl:188; src/game_sp/g_sp_savegame.cpp:985
+0x007ED024,,src/game_sp/g_sp_save_actor.inl:188
+0x007ED030,,src/game_sp/g_sp_save_vehicle.inl:2; src/game_sp/g_sp_save_vehicle.inl:99; src/game_sp/g_sp_savegame.cpp:986
+0x007ED04B,,src/game_sp/g_sp_save_vehicle.inl:99
+0x007ED04D,G_LoadGame,src/game_sp/g_sp_save_level.inl:2; src/game_sp/g_sp_save_level.inl:255; src/game_sp/g_sp_savegame.cpp:987
+0x007ED056,,src/game_sp/g_anim_commands_sp.cpp:331; src/game_sp/g_anim_commands_sp.h:21
+0x007ED075,,src/game_sp/g_anim_commands_sp.cpp:331
+0x007ED077,,src/game_sp/g_anim_commands_sp.cpp:360; src/game_sp/g_anim_commands_sp.h:21
+0x007ED0F1,,src/game_sp/g_anim_commands_sp.cpp:360
+0x007ED105,,src/game_sp/g_sp_save_level.inl:84
+0x007ED152,,src/game_sp/g_sp_save_level.inl:84
+0x007ED167,,src/game_sp/g_sp_save_level.inl:108
+0x007ED187,,src/game_sp/g_sp_save_level.inl:108
+0x007ED196,,src/game_sp/g_sp_save_level.inl:305
+0x007ED1B1,,src/game_sp/g_sp_save_level.inl:136
+0x007ED1E6,,src/game_sp/g_sp_save_level.inl:136
+0x007ED1E8,,src/game_sp/g_sp_save_level.inl:151
+0x007ED21D,,src/game_sp/g_sp_save_level.inl:151
+0x007ED220,,src/game_sp/g_sp_save_level.inl:171
+0x007ED240,,src/game_sp/g_sp_save_level.inl:171
+0x007ED24A,,src/game_sp/g_sp_save_level.inl:327
+0x007ED256,,src/game_sp/g_sp_save_level.inl:341
+0x007ED278,G_LoadGame,src/game_sp/g_sp_save_level.inl:2; src/game_sp/g_sp_save_level.inl:255; src/game_sp/g_sp_savegame.cpp:987
+0x007ED3C2,,src/game_sp/g_sp_savegame.cpp:1017
+0x007ED4C4,,src/game_sp/g_sp_savegame.cpp:452; src/game_sp/g_sp_savegame.cpp:456
+0x007ED5C9,G_SaveState,src/game_sp/g_sp_savegame.cpp:440
+0x007ED86C,,src/game_sp/g_sp_savegame.cpp:456
+0x007ED87E,,src/game_sp/g_sp_savegame.cpp:486
+0x007ED886,,src/game_sp/g_sp_savegame.cpp:488
+0x007EDA40,,src/game_sp/g_sp_savegame.cpp:452
+0x007EDA53,,src/game_sp/g_sp_savegame.cpp:741
+0x007EDA57,,src/game_sp/g_sp_savegame.cpp:488; src/game_sp/g_sp_savegame.cpp:742
+0x007EDA64,,src/game_sp/g_sp_savegame.cpp:744
+0x007EDA70,,src/game_sp/g_sp_savegame.cpp:745
+0x007EDA75,,src/game_sp/g_sp_savegame.cpp:636
+0x007EDB65,,src/game_sp/g_sp_savegame.cpp:636
+0x007EDB6C,,src/game_sp/g_sp_savegame.cpp:747
+0x007EDB71,,src/game_sp/g_sp_savegame.cpp:621
+0x007EDC2C,,src/game_sp/g_sp_savegame.cpp:621
+0x007EDC3F,,src/game_sp/g_sp_save_actor.inl:2; src/game_sp/g_sp_save_actor.inl:151; src/game_sp/g_sp_savegame.cpp:749
+0x007EDC50,,src/game_sp/g_sp_save_actor.inl:70
+0x007EDCCC,,src/game_sp/g_sp_save_actor.inl:151
+0x007EDCCE,,src/game_sp/g_sp_save_actor.inl:3; src/game_sp/g_sp_save_actor.inl:158; src/game_sp/g_sp_savegame.cpp:750
+0x007EDCE0,,src/game_sp/g_sp_save_actor.inl:135
+0x007EDD56,,src/game_sp/g_sp_save_actor.inl:158
+0x007EDD58,,src/game_sp/g_sp_save_vehicle.inl:2; src/game_sp/g_sp_save_vehicle.inl:92; src/game_sp/g_sp_savegame.cpp:751
+0x007EDD7F,,src/game_sp/g_sp_save_vehicle.inl:92
+0x007EDD81,G_SaveState,src/game_sp/g_sp_save_level.inl:1; src/game_sp/g_sp_save_level.inl:231; src/game_sp/g_sp_savegame.cpp:752
+0x007EDD82,,src/game_sp/g_sp_save_level.inl:232
+0x007EDD8A,,src/game_sp/g_anim_commands_sp.cpp:324; src/game_sp/g_anim_commands_sp.h:20; src/game_sp/g_sp_save_level.inl:233
+0x007EDDD8,,src/game_sp/g_anim_commands_sp.cpp:324
+0x007EDDDA,,src/game_sp/g_anim_commands_sp.cpp:342; src/game_sp/g_anim_commands_sp.h:20; src/game_sp/g_sp_save_level.inl:234
+0x007EDF1E,,src/game_sp/g_anim_commands_sp.cpp:342
+0x007EDF21,,src/game_sp/g_sp_save_level.inl:235
+0x007EDF27,,src/game_sp/g_sp_save_level.inl:236
+0x007EDF40,,src/game_sp/g_sp_save_level.inl:238
+0x007EDF64,,src/game_sp/g_sp_save_level.inl:240
+0x007EDF70,,src/game_sp/g_sp_save_level.inl:95
+0x007EDFF8,,src/game_sp/g_sp_save_level.inl:95
+0x007EE00B,,src/game_sp/g_sp_save_level.inl:241
+0x007EE011,,src/game_sp/g_sp_save_level.inl:241
+0x007EE01C,,src/game_sp/g_sp_save_level.inl:128
+0x007EE047,,src/game_sp/g_sp_save_level.inl:128; src/game_sp/g_sp_save_level.inl:243
+0x007EE04D,,src/game_sp/g_sp_save_level.inl:244
+0x007EE052,,src/game_sp/g_sp_save_level.inl:163; src/game_sp/g_sp_save_level.inl:245
+0x007EE0C5,,src/game_sp/g_sp_save_level.inl:163
+0x007EE0CA,,src/game_sp/g_sp_save_level.inl:246
+0x007EE0D0,,src/game_sp/g_sp_save_level.inl:247
+0x007EE0D6,,src/game_sp/g_sp_save_level.inl:248
+0x007EE0F6,G_SaveState,src/game_sp/g_sp_save_level.inl:1; src/game_sp/g_sp_save_level.inl:231; src/game_sp/g_sp_savegame.cpp:752
+0x007EE0FD,,src/game_sp/g_sp_savegame.cpp:753
+0x007EE105,,src/game_sp/g_sp_savegame.cpp:754
+0x007EE10F,,src/game_sp/g_sp_savegame.cpp:755
+0x007EF160,,src/game_mp/g_scr_main_mp.cpp:292
+0x007F4E6E,,src/game_mp/g_scr_main_mp.cpp:3734
+0x007F4EF4,,src/game_mp/g_scr_main_mp.cpp:3735; src/game_mp/g_scr_main_mp.cpp:3794
+0x007F4F41,,src/game_mp/g_scr_main_mp.cpp:3735
+0x007F4FB6,,src/game_mp/g_scr_main_mp.cpp:3735
+0x007F4FBE,,src/game_mp/g_scr_main_mp.cpp:3736
+0x007F4FD4,,src/game_mp/g_scr_main_mp.cpp:3734
+0x007F53E0,,src/game_sp/g_scr_sp_ai_cmds.cpp:63; src/game_sp/g_scr_sp_ai_cmds.h:9
+0x007F79FE,,src/game_sp/g_sp_savegame.cpp:399
+0x007FB467,,src/game_mp/g_scr_main_mp.cpp:8568
+0x007FBD3A,,src/game_sp/g_scr_sp_players.cpp:70
+0x007FBEF0,,src/game_sp/g_scr_sp_entity.cpp:1232
+0x007FBFBC,,src/game_mp/g_scr_main_mp.cpp:10250
+0x00800185,,src/game_sp/g_scr_sp_ai_cmds.cpp:189
+0x00802CCF,,src/game_mp/g_scr_main_mp.cpp:10303
+0x00802D1A,,src/game_mp/g_scr_main_mp.cpp:10380
+0x00802D60,G_m_shellshock,src/game_mp/g_scr_main_mp.cpp:10282; src/game_mp/g_scr_main_mp.cpp:10298
+0x00802D80,,src/game_mp/g_scr_main_mp.cpp:10298
+0x00802E12,,src/game_mp/g_scr_main_mp.cpp:10302
+0x00803E8F,,src/game_sp/g_sp_savegame.cpp:477
+0x00803EFB,,src/game_sp/g_sp_savegame.cpp:477
+0x00805978,,src/game_mp/g_scr_main_mp.cpp:13714
+0x008071F0,,src/game_sp/g_sp_levelstart.cpp:268
+0x00808605,,src/game/actor_scripted.cpp:728
+0x008108FA,,src/game_sp/g_sp_savegame.cpp:444
+0x008128C2,,src/game_mp/g_spawn_mp.cpp:372
+0x00813989,,src/game/g_missile.cpp:5540; src/game/g_weapon.cpp:561
+0x00813C93,,src/game/g_weapon.cpp:363
+0x00813D53,,src/game/g_weapon.cpp:379
+0x00813ECC,Melee_DoDamage,src/game/g_weapon.cpp:448
+0x008180B8,,src/game_mp/player_use_mp.cpp:662
+0x00818235,,src/game_mp/player_use_mp.cpp:735
+0x00819290,,src/game_sp/g_scr_sp_ai.cpp:276
+0x0082A228,Cmd_Exec_f,src/qcommon/cmd.cpp:1316; src/qcommon/common.cpp:2520
+0x0082A269,Cmd_Exec_f,src/qcommon/cmd.cpp:1316; src/qcommon/common.cpp:2520
+0x0082BCCA,,src/game_sp/actor_sp_ext.cpp:62; src/game_sp/actor_sp_ext.h:29
+0x0082BCFA,,src/game/actor_zombie_dog_exposed.cpp:242
+0x0082BCFF,Com_Init,src/qcommon/common.cpp:2327
+0x0082BD69,Com_Init,src/qcommon/common.cpp:2327
+0x0082C86F,,src/qcommon/common.cpp:3343
+0x0082C9DB,,src/qcommon/common.cpp:3187; src/qcommon/common.cpp:3315
+0x0082CC1A,,src/qcommon/common.cpp:3166
+0x0082CE3B,,src/qcommon/common.cpp:2608
+0x0082CF01,Com_Init,src/qcommon/common.cpp:1695; src/qcommon/common.cpp:2014
+0x0082D0BD,,src/qcommon/common.cpp:2073
+0x0082D25F,,src/qcommon/common.cpp:2172
+0x0082D28B,,src/qcommon/common.cpp:2172
+0x00832B93,Ragdoll_CreatePhysObj,src/ragdoll/ragdoll.h:175; src/ragdoll/ragdoll_update.cpp:1031
+0x008339D7,,src/game_sp/g_sp_loadgame.cpp:231
+0x008361C6,,src/ui/ui_main.cpp:3435
+0x00837C31,,src/ui/ui_main.cpp:3645
+0x0083EA0D,Item_Text_Paint,src/ui/ui_shared.cpp:9036
+0x0083FE95,,src/game_mp/g_scr_main_mp.cpp:3581
+0x0087C76E,SV_Map_f,src/server_mp/sv_ccmds_mp.cpp:381
+0x0087C798,SV_Map_f,src/server_mp/sv_ccmds_mp.cpp:381
+0x0087C7AF,,src/client/cl_sp_loading.cpp:249
+0x0087C7D3,,src/client/cl_sp_loading.cpp:249
+0x0087C830,,src/game_sp/g_sp_savegame.h:36
+0x0087C85C,,src/game_sp/g_sp_loadgame.cpp:191
+0x0087D06A,,src/server_mp/sv_ccmds_mp.cpp:77
+0x0087D147,,src/game_sp/g_sp_loadgame.cpp:247
+0x0087D18D,,src/game_sp/g_sp_loadgame.cpp:247
+0x0087E44F,,src/server_mp/sv_main_mp.cpp:1586
+0x0087E45C,SV_RunClientConnectCallbacks,src/server_mp/sv_main_mp.cpp:1154
+0x0087E461,,src/server_mp/sv_main_mp.cpp:1155
+0x0087E479,,src/server_mp/sv_main_mp.cpp:1155
+0x0087E498,G_RunFrame,src/server_mp/sv_main_mp.cpp:1155; src/server_mp/sv_main_mp.cpp:1332; src/server_mp/sv_main_mp.cpp:1586
+0x0087E4A5,,src/server_mp/sv_main_mp.cpp:1155
+0x0087E4BD,,src/server_mp/sv_main_mp.cpp:1155
+0x0087E4D7,,src/game_sp/g_sp_savegame.h:7; src/server_mp/sv_main_mp.cpp:1156; src/server_mp/sv_main_mp.cpp:1332
+0x0087E4DC,SV_CheckTimeouts,src/server_mp/sv_main_mp.cpp:1156
+0x0087E4E5,SV_SendClientMessages,src/server_mp/sv_main_mp.cpp:1156
+0x00881C31,,src/client_mp/cl_input_mp.cpp:1212
+0x00881CE6,,src/client_mp/cl_input_mp.cpp:1236
+0x0088EDF9,,src/cgame_mp/cg_main_mp.cpp:3430
+0x0088FCC6,,src/cgame_mp/cg_servercmds_mp.cpp:600
+0x00890A8E,CG_PredictPlayerState,src/cgame_mp/cg_predict_mp.cpp:740
+0x00890B37,,src/cgame/cg_sp_hud.cpp:370
+0x00890BA2,,src/cgame/cg_sp_hud.cpp:370
+0x00890F51,,src/cgame/cg_sp_hud.cpp:388
+0x00890F8A,,src/cgame/cg_sp_hud.cpp:388
+0x00891BB5,,src/cgame/cg_sp_hud.cpp:574
+0x00891C32,,src/cgame/cg_sp_hud.cpp:574
+0x008920AA,,src/cgame/cg_sp_hud.cpp:515; src/game_mp/g_main_mp.cpp:3909
+0x008921B8,,src/cgame/cg_sp_hud.cpp:361
+0x00895457,,src/cgame/cg_scr_sp_client.cpp:838
+0x008AF246,,src/sound/snd.cpp:882
+0x008AF274,,src/sound/snd.cpp:912
+0x008AF5E2,,src/sound/snd.cpp:1155
+0x008AF686,,src/sound/snd.cpp:1155
+0x008AF830,,src/sound/snd.cpp:1396
+0x008AF84A,,src/sound/snd.cpp:1396
+0x008AF875,,src/sound/snd.cpp:1396
+0x008AF8CE,,src/sound/snd.cpp:1538
+0x008AF919,,src/sound/snd.cpp:1538
+0x008B0470,,src/sound/snd.cpp:2498
+0x008B0474,,src/sound/snd.cpp:2498
+0x008B4F29,,src/live/live_win.cpp:1160
+0x008B4FC4,,src/live/live_win.cpp:1156; src/live/live_win.cpp:1162
