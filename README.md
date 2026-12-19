@@ -1,63 +1,60 @@
 # BO1 SP Symbols
-
-A symbol map for the retail Steam build of Call of Duty: Black Ops (2010) singleplayer, `BlackOps.exe`. It names functions, globals, dvars and code sites by their address in the retail exe, so you can read the game in a disassembler or hook it from a mod without starting from nothing.
-
-The exe is 32-bit, loads at 0x400000 and has no relocations, so every address here is the same on every copy of the Steam build.
-
-## What is in it
-
+ 
+Function, global and dvar names for the retail Steam `BlackOps.exe` (Call of Duty: Black Ops, 2010, singleplayer and zombies), listed by address.
+ 
+The exe loads at 0x400000 and has no relocations, so the addresses are the same on every copy of the Steam build.
+ 
+## Files
+ 
 | File | Contents |
 |---|---|
-| `map/functions.csv` | 6,093 functions, 5,305 of them named, with size and confidence |
-| `map/globals.csv` | Globals in the data sections (64 named) |
-| `map/dvars.csv` | 49 dvars with the address of their registration or pointer |
-| `map/code_refs.csv` | Addresses inside functions that source comments refer to |
-| `map/manual.csv` | 110 names confirmed by hand, some with full signatures |
-| `map/unlabelled.csv` | Cited addresses that have no name yet |
-| `map/conflicts.md` | Addresses with more than one candidate name, left unnamed |
-| `map/match_eval.md` | How accurate the matcher is on held-out names |
-
-Paths in the `source` columns (such as `src/cgame/cg_weapons.cpp:7411`) refer to the reference source the names were taken from, not to this repo.
-
+| `map/functions.csv` | 6,093 functions, 5,305 named |
+| `map/globals.csv` | 64 named globals |
+| `map/dvars.csv` | 49 dvars and where they're registered |
+| `map/code_refs.csv` | Addresses inside functions |
+| `map/manual.csv` | 110 names confirmed by hand |
+| `map/unlabelled.csv` | Known addresses with no name yet |
+| `map/conflicts.md` | Addresses with more than one possible name, left unnamed |
+| `map/match_eval.md` | Accuracy test of the matcher |
+ 
+The `source` column points into the reference source the name came from, not into this repo.
+ 
 ## Confidence
-
-| Level | Meaning | Count |
+ 
+| Level | Where the name came from | Count |
 |---|---|---|
-| `high` | Cited by address in the reference source, or confirmed by hand (`source` is `manual`) | 165 |
-| `medium` | Matched to the reference build by strings or call graph | 2,607 |
-| `low` | Matched only by neighbouring functions | 2,533 |
-
-Treat `high` names as reliable. Check `medium` and `low` names in the disassembly before relying on them.
-
-## How it is built
-
-The names come from a reconstructed source tree of the game (`bo1-zombies-baseline`, not included here) and its compiled build.
-
-1. `tools/seed_from_client.py` collects the retail addresses cited in the source comments.
-2. `tools/match_client.py` analyses the retail exe and the reference build in Ghidra and names further retail functions by matching strings, the call graph and neighbouring functions.
-3. `tools/book.py` records names confirmed by hand. They override everything else and survive reruns.
-
-## Using the tools
-
-Requirements: Python 3 with `pip install -r requirements.txt`, Ghidra 12.2 unpacked in `tools/ghidra_12.2_PUBLIC`, and a JDK that Ghidra accepts. Rebuilding the map also needs the reference build next to this repo; recording names by hand does not.
-
+| `high` | A retail address written in the reference source, or confirmed by hand | 165 |
+| `medium` | Matched by strings or call graph | 2,607 |
+| `low` | Matched by neighbouring functions only | 2,533 |
+ 
+`high` names are reliable. `medium` and `low` are automatic matches: in testing (`map/match_eval.md`) about 75% of them were right, and many of the misses were the same function under a different name. Check them in a disassembler before relying on them.
+ 
+## How it's built
+ 
+The reference source is [MisaDev4](https://github.com/MisaDev4)'s decompile of the game, built locally with a PDB.
+ 
+1. `tools/seed_from_client.py` reads the retail addresses written in the reference source's comments.
+2. `tools/match_client.py` loads the retail exe and the reference build into Ghidra and matches more functions by strings, call graph and neighbours.
+3. `tools/book.py` records names confirmed by hand. These override everything else and are kept when the map is rebuilt.
+ 
+## Usage
+ 
+Needs Python 3 (`pip install -r requirements.txt`), Ghidra 12.2 in `tools/ghidra_12.2_PUBLIC`, and a JDK Ghidra supports. The tools look for the exe in the default Steam folder; set `BO1_RETAIL_EXE` to use another path.
+ 
 ```
-python tools/book.py record 0x008B5DB0 Zork_GetOperand --note "where it was confirmed"
-python tools/book.py signature 0x008B5DB0 "unsigned short __usercall Zork_GetOperand@<ax>(int index@<eax>, const ZorkInstruction *ins@<ecx>)"
 python tools/book.py list
+python tools/book.py record <address> <name> --note "<how it was confirmed>"
+python tools/book.py signature <address> "<signature>"
 python tools/match_client.py all
 ```
-
+ 
 Signatures use the retail calling convention, with register arguments written IDA style (`@<reg>`).
-
-The tools look for the exe in the default Steam folder. Set `BO1_RETAIL_EXE` to use another path.
-
-## Contributing
-
-Corrections and new names are welcome. Open an issue or pull request with the address, the name and how you confirmed it.
-
+ 
+`book.py` works on its own. `match_client.py` also needs the reference source built in a folder named `bo1-zombies-baseline` next to this repo.
+ 
 ## Legal
-
-This project is not affiliated with or endorsed by Activision or Treyarch. It contains no game files or game code: only addresses, names and tools. You need your own copy of the game. Call of Duty and Black Ops are trademarks of Activision Publishing, Inc.
-
-The tools and the map are released under the [MIT License](LICENSE).
+ 
+Not affiliated with Activision or Treyarch. Contains no game files or game code. Call of Duty and Black Ops are trademarks of Activision Publishing, Inc.
+ 
+Released under the [MIT License](LICENSE).
+ 
